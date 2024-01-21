@@ -1,0 +1,9 @@
+## Schetsen
+Ik heb 2 snelle schetsen gemaakt waarmee ik kon uitleggen aan de klant hoe wij mogelijk het formulier zouden kunnen maken. Hierin laat ik zien hoe je een URL zou kunnen toevoegen op de pagina, ook maak ik hierin duidelijk wat andere functies zouden kunnen zijn op deze pagina zoals een veld waar een tip in kan staan voor het toevoegen van een link.
+![](https://media.discordapp.net/attachments/793090681010257933/1198734840275665016/IMG_4142.jpg?ex=65bffbd1&is=65ad86d1&hm=b56c770350de621bb892e1e743293a72a9c228a6909ef76314a8134730121a91&=&format=webp&width=1440&height=943)
+In deze schets laat ik zien hoe het eruit zou kunnen zien als je een url hebt toegevoegd via het formulier.
+![](https://media.discordapp.net/attachments/793090681010257933/1198734840598630542/IMG_4141.jpg?ex=65bffbd1&is=65ad86d1&hm=b4d051af969952f5e0c4786ec77373a8851ddc60527246fcd77cae1fc31c0801&=&format=webp&width=1440&height=1188)
+
+## Figma
+Mijn schetsen heb ik uitgewerkt vervolgens uitgewerkt in Figma. Dit heb ik gedaan om zelf een beter beeld te krijgen van hoe ik precies wil dat het eruit ziet. Dit heeft ook geholpen om aan mijn teamgenoten te laten zien hoe ik precies denk dat het formulier eruit zou moeten zien (ik vind dat dit meer helpt omdat ik denk dat het makkelijker is iets duidelijk te maken met een figma schets dan een schets met de hand).
+![](https://media.discordapp.net/attachments/793090681010257933/1198735266198859896/Screenshot_2024-01-21_220518.png?ex=65bffc36&is=65ad8736&hm=59171c34e97fdc9d73767b48b3f95218dfc11cae0005f0bc91a578497bf60b42&=&format=webp&quality=lossless&width=1131&height=553)
